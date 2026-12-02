@@ -3,6 +3,8 @@
 Sitio estático de una sola página para presentar los sistemas que desarrollo en el
 Proyecto Especial Chavimochic y los productos desplegados en Vercel.
 
+**Publicado:** <https://luisrz1.github.io/portafolio/>
+
 ## Contenido
 
 - **Geoportal SGDA** — visor SIG y calidad de agua (sistema interno).
