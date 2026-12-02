@@ -4,12 +4,18 @@
   const header = document.getElementById("site-header");
   const navToggle = document.querySelector(".nav-toggle");
   const nav = document.getElementById("menu");
+  const progressBar = document.querySelector(".scroll-progress span");
   const filters = Array.from(document.querySelectorAll(".filter"));
   const projects = Array.from(document.querySelectorAll(".project"));
   const reveals = Array.from(document.querySelectorAll(".reveal"));
 
   const setHeaderState = () => {
     header.classList.toggle("is-scrolled", window.scrollY > 8);
+    if (progressBar) {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = max > 0 ? (window.scrollY / max) * 100 : 0;
+      progressBar.style.width = `${Math.min(100, Math.max(0, progress))}%`;
+    }
   };
 
   setHeaderState();

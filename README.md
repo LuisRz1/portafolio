@@ -9,8 +9,8 @@ fotos pegadas con cinta y capturas reales de los sistemas.
 
 - **Agentes de IA** — asistentes RAG, Text-to-SQL, automatizaciones con LLM y flujos con herramientas, mencionados en el perfil y en el stack.
 
-- **Geoportal SGDA** — visor SIG y calidad de agua del PECH, con capturas reales de pozos,
-  drenes y agua superficial.
+- **Geoportal SGDA** — visor SIG y calidad de agua del PECH, con 6 capturas reales:
+  mapas, catastro, campañas, reporte de calidad y asistente de IA.
 - **CHAVIsystems** — intranet modular de laboratorio, catastro, inventario y servicios,
   con capturas reales y datos personales difuminados.
 - **BattleGraph**, **Silk**, **Smarty IoT** y **Órbita** — productos desplegados en Vercel.
@@ -62,4 +62,5 @@ assets/
 Las capturas de sistemas internos se incluyen como muestra de trabajo. Los nombres y
 datos personales de terceros fueron difuminados. Las portadas de proyectos sin acceso
 son ilustraciones, no capturas de pantalla. Al hacer clic en una captura se abre una
-galería con navegación por teclado, botones y miniaturas.
+galería con navegación por teclado, botones y miniaturas. En móvil, las galerías
+múltiples se recorren con un deslizamiento horizontal.
