@@ -1,27 +1,30 @@
-# Portafolio — Luis Angulo Ruiz
+# Cuaderno de proyectos — Luis Gustavo Angulo Ruiz
 
-Sitio estático de una sola página para presentar los sistemas que desarrollo en el
-Proyecto Especial Chavimochic y los productos desplegados en Vercel.
+Portafolio personal con estética de cuaderno de campo: papel rayado, anotaciones a lápiz,
+fotos pegadas con cinta y capturas reales de los sistemas.
 
 **Publicado:** <https://luisrz1.github.io/portafolio/>
 
 ## Contenido
 
-- **Geoportal SGDA** — visor SIG y calidad de agua (sistema interno).
-- **CHAVIsystems** — intranet modular del PECH (sistema interno).
-- **gestionTI2026** — inventario, ventas y producción agraria (sistema interno).
-- **Chavimochic Marketplace** — tienda virtual de productos agrícolas (sistema interno).
-- **Sistema de Facturación** — Laravel + worker de WhatsApp en Railway.
-- **BattleGraph** — landing y MVP para el hackathon de Minedu.
-- **Silk** — landing de reciclaje e impresión 3D.
-- **Smarty IoT** — interfaz de control de dispositivos.
-- **SeparadorPDF** — aplicación de escritorio para separar y foliar PDFs.
-- **Recover** — control plane para PayPal AI Hackathon.
-- **Órbita: La última luz** — documentación y diseño de un juego para NASA Space Apps.
+- **Geoportal SGDA** — visor SIG y calidad de agua del PECH, con capturas reales de pozos,
+  drenes y agua superficial.
+- **CHAVIsystems** — intranet modular de laboratorio, catastro, inventario y servicios,
+  con capturas reales y datos personales difuminados.
+- **BattleGraph**, **Silk**, **Smarty IoT** y **Órbita** — productos desplegados en Vercel.
+- **Sistema de Facturación**, **gestionTI2026**, **Marketplace**, **SeparadorPDF** y **Recover** —
+  productos internos, de escritorio y de hackathon.
+
+## Datos de contacto
+
+- Teléfono: +51 925 923 740
+- Correo: luisanguloruiz23@gmail.com
+- LinkedIn: <https://www.linkedin.com/in/luis-gustavo-angulo-ruiz-755829306/>
+- GitHub: <https://github.com/LuisRz1>
 
 ## Desarrollo local
 
-El sitio no tiene dependencias ni build. Sirve la carpeta con cualquier servidor estático:
+Sin dependencias ni build. Sirve la carpeta con cualquier servidor estático:
 
 ```bash
 python -m http.server 8099
@@ -29,34 +32,31 @@ python -m http.server 8099
 
 Abre `http://localhost:8099/`.
 
-## Despliegue en Vercel
+## Publicación
+
+El sitio se publica automáticamente con GitHub Pages desde la rama `main`.
+Cada `git push` actualiza <https://luisrz1.github.io/portafolio/>.
+
+También incluye `vercel.json` para desplegarlo en Vercel si se necesita:
 
 ```bash
 vercel --prod
 ```
 
-No requiere configuración adicional: `index.html` es la entrada y `vercel.json`
-define caché para los recursos de `assets/`.
-
 ## Estructura
 
 ```
 index.html
-vercel.json
 assets/
-  app.js            Filtros, navegación móvil y animaciones de entrada
-  styles.css        Diseño responsive y tipografías locales
-  fonts/            Sora e Inter en WOFF2
-  proyectos/        Portadas: capturas reales y composiciones SVG
+  app.js              Filtros, menú móvil y animaciones de entrada
+  styles.css          Papel, tipografías manuscritas y diseño responsive
+  perfil.jpg          Foto de perfil
+  sistemas/           Capturas reales de Geoportal y CHAVIsystems
+  proyectos/          Capturas de productos y portadas ilustrativas
+  fonts/              Caveat, Patrick Hand y Courier Prime
+  og-image.png        Imagen para compartir en redes
 ```
 
-Las portadas de los sistemas internos son composiciones ilustrativas y no contienen
-datos institucionales. Las capturas de BattleGraph y Silk corresponden a sus sitios
-públicos desplegados.
-
-## Enlaces
-
-- GitHub: <https://github.com/LuisRz1>
-- BattleGraph: <https://battlegraf-landing-five.vercel.app>
-- Silk: <https://silk-landing-two.vercel.app>
-- Smarty IoT: <https://iot-web-proyect.vercel.app>
+Las capturas de sistemas internos se incluyen como muestra de trabajo. Los nombres y
+datos personales de terceros fueron difuminados. Las portadas de proyectos sin acceso
+son ilustraciones, no capturas de pantalla.
