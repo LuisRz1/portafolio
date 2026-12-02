@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luis Angulo Ruiz — Portafolio de software</title>
+  <meta name="description" content="Portafolio de Luis Angulo Ruiz: sistemas de gestión, visores SIG y productos web para agua, agricultura y operaciones. Proyectos en Chavimochic y despliegues en Vercel.">
+  <meta name="author" content="Luis Angulo Ruiz">
+  <meta name="theme-color" content="#07090c">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:site_name" content="Luis Angulo Ruiz">
+  <meta property="og:title" content="Luis Angulo Ruiz — Portafolio de software">
+  <meta property="og:description" content="Sistemas claros para operaciones complejas. SIG, gestión pública, datos y productos web.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portafolio de Luis Angulo Ruiz: sistemas claros para operaciones complejas.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/sora-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#inicio" aria-label="Luis Angulo Ruiz, inicio">
+        <span class="brand__mark" aria-hidden="true">LA</span>
+        <span class="brand__text">
+          <strong>Luis Angulo</strong>
+          <small>Portafolio 2026</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav" id="menu" aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#trayectoria">Trayectoria</a>
+        <a href="#stack">Stack</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a class="header-link" href="https://github.com/LuisRz1" target="_blank" rel="noopener">
+        GitHub
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="wrap hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow reveal">Portafolio · 2026 <span class="eyebrow__dot"></span> La Libertad, Perú</p>
+          <h1 class="reveal">Sistemas claros para <em>operaciones complejas.</em></h1>
+          <p class="hero__lead reveal">
+            Diseño y construyo plataformas web, visores SIG y automatizaciones para gestión pública,
+            agricultura y operaciones. De la base de datos a la pantalla que el equipo usa todos los días.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary" href="#proyectos">
+              Explorar proyectos
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="https://github.com/LuisRz1" target="_blank" rel="noopener">
+              Ver GitHub
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <dl class="hero__facts reveal">
+            <div>
+              <dt>04</dt>
+              <dd>Sistemas en Chavimochic</dd>
+            </div>
+            <div>
+              <dt>03</dt>
+              <dd>Productos en Vercel</dd>
+            </div>
+            <div>
+              <dt>03</dt>
+              <dd>Hackathons</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="profile-card reveal" aria-label="Resumen profesional">
+          <div class="profile-card__bar">
+            <span class="status"><span class="status__dot"></span> En producción</span>
+            <span class="mono">PERFIL / 01</span>
+          </div>
+
+          <div class="profile-card__rows">
+            <div class="profile-row">
+              <span>Rol</span>
+              <strong>Desarrollador full-stack</strong>
+            </div>
+            <div class="profile-row">
+              <span>Foco</span>
+              <strong>Gestión pública, agua y agricultura</strong>
+            </div>
+            <div class="profile-row">
+              <span>Stack base</span>
+              <strong>PHP · PostgreSQL · Laravel · Python</strong>
+            </div>
+            <div class="profile-row">
+              <span>Ahora</span>
+              <strong>Proyecto Especial Chavimochic</strong>
+            </div>
+          </div>
+
+          <div class="profile-card__map" aria-hidden="true">
+            <svg viewBox="0 0 360 150" preserveAspectRatio="none">
+              <path d="M0 112 C48 86 74 128 112 100 C150 72 178 108 214 84 C250 60 286 92 360 58" fill="none" stroke="rgba(94,234,212,.5)" stroke-width="1.4"/>
+              <path d="M0 132 C52 112 88 140 130 120 C172 100 206 126 246 106 C286 86 320 108 360 88" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1"/>
+              <circle cx="112" cy="100" r="4" fill="#5eead4"/>
+              <circle cx="214" cy="84" r="3" fill="#fbbf24"/>
+              <circle cx="286" cy="92" r="2.4" fill="#5eead4"/>
+              <text x="122" y="92" fill="rgba(255,255,255,.42)" font-size="9" font-family="Inter, sans-serif">CHAVIMOCHIC</text>
+            </svg>
+          </div>
+
+          <a class="profile-card__link" href="https://github.com/LuisRz1" target="_blank" rel="noopener">
+            <span>github.com/LuisRz1</span>
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13L13 3M6 3h7v7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </aside>
+      </div>
+
+      <div class="wrap hero__ticker" aria-label="Tecnologías principales">
+        <span>PHP 8.3</span><span class="sep">/</span>
+        <span>PostgreSQL + PostGIS</span><span class="sep">/</span>
+        <span>Laravel</span><span class="sep">/</span>
+        <span>Python</span><span class="sep">/</span>
+        <span>TypeScript</span><span class="sep">/</span>
+        <span>Leaflet + GeoServer</span>
+      </div>
+    </section>
+
+    <section class="section" id="proyectos">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">01 — Trabajo seleccionado</p>
+            <h2 class="reveal">Proyectos que ya están<br>en operación.</h2>
+          </div>
+          <p class="section-head__lead reveal">
+            Sistemas internos, productos desplegados y prototipos de hackathon.
+            Filtra por contexto para ver el tipo de problema que resuelve cada uno.
+          </p>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filtrar proyectos">
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Todos <span>11</span></button>
+          <button class="filter" type="button" data-filter="chavimochic" aria-pressed="false">Chavimochic <span>04</span></button>
+          <button class="filter" type="button" data-filter="vercel" aria-pressed="false">Vercel <span>03</span></button>
+          <button class="filter" type="button" data-filter="hackathon" aria-pressed="false">Hackathons <span>03</span></button>
+          <button class="filter" type="button" data-filter="producto" aria-pressed="false">Producto <span>03</span></button>
+          <button class="filter" type="button" data-filter="herramientas" aria-pressed="false">Herramientas <span>01</span></button>
+        </div>
+
+        <div class="projects" id="projects-grid">
+          <article class="project project--featured reveal" data-tags="chavimochic">
+            <div class="project__media">
+              <img src="assets/proyectos/geoportal.svg" width="1200" height="750" alt="Composición gráfica del Geoportal SGDA: mapa de puntos de monitoreo y panel de calidad de agua" fetchpriority="high">
+              <span class="badge">Sistema interno</span>
+              <span class="project__no mono">01</span>
+            </div>
+            <div class="project__body">
+              <p class="project__kicker">Chavimochic <span>·</span> SIG y datos</p>
+              <h3>Geoportal SGDA</h3>
+              <p class="project__desc">
+                Visor geográfico y sistema de calidad de agua para los valles de Chavimochic:
+                catastro de pozos, drenes y agua superficial, campañas de monitoreo, fichas de campo
+                y reportes operativos.
+              </p>
+              <ul class="project__highlights">
+                <li>Catastro unificado con Leaflet, GeoServer y PostGIS.</li>
+                <li>Campañas, laboratorio y trazabilidad de órdenes por valle.</li>
+                <li>Asistente Text-to-SQL con validación y transacciones de solo lectura.</li>
+              </ul>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>PHP 8.3</li><li>PostgreSQL</li><li>PostGIS</li><li>Leaflet</li><li>GeoServer</li>
+              </ul>
+              <div class="project__foot">
+                <span class="locked">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="7" width="9" height="6.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 7V5.5a2.5 2.5 0 0 1 5 0V7" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+                  Operación interna · PECH
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="vercel hackathon">
+            <div class="project__media">
+              <img src="assets/proyectos/battlegraf.webp" width="1440" height="900" alt="Landing de BattleGraph con estética de videojuego y botones para crear cuenta o probar la batalla" loading="lazy">
+              <span class="badge badge--live"><span></span> Live en Vercel</span>
+              <span class="project__no mono">02</span>
+            </div>
+            <div class="project__body">
+              <p class="project__kicker">Hackathon Minedu <span>·</span> Edtech</p>
+              <h3>BattleGraph</h3>
+              <p class="project__desc">
+                Plataforma escolar de aprendizaje gamificado: los estudiantes conquistan un grafo
+                de materias con trivia, tareas, XP, rangos y clanes. Incluye landing institucional,
+                panel web y MVP móvil.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>Astro</li><li>Flutter</li><li>FastAPI</li><li>Supabase</li>
+              </ul>
+              <div class="project__foot">
+                <a href="https://battlegraf-landing-five.vercel.app" target="_blank" rel="noopener">Abrir demo <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/LuisRz1/battlegraf" target="_blank" rel="noopener">Código <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="producto">
+            <div class="project__media">
+              <img src="assets/proyectos/facturas.svg" width="1200" height="750" alt="Composición del Sistema de Facturación: factura pagada, recordatorio de WhatsApp y conciliación" loading="lazy">
+              <span class="badge">Producto</span>
+              <span class="project__no mono">03</span>
+            </div>
+            <div class="project__body">
+              <p class="project__kicker">Finanzas <span>·</span> Operaciones</p>
+              <h3>Sistema de Facturación</h3>
+              <p class="project__desc">
+                Plataforma de facturación y cobranza en soles y dólares: abonos, conciliación,
+                comprobantes en S3 y recordatorios por WhatsApp desde un worker independiente.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>Laravel 12</li><li>MySQL</li><li>Tailwind</li><li>Node.js</li><li>Railway</li>
+              </ul>
+              <div class="project__foot">
+                <a href="https://github.com/LuisRz1/sistema-facturas" target="_blank" rel="noopener">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="chavimochic">
+            <div class="project__media">
+              <img src="assets/proyectos/chavisystems.svg" width="1200" height="750" alt="Composición de CHAVIsystems: cuadrícula de módulos de una intranet administrativa" loading="lazy">
+              <span class="badge">Sistema interno</span>
+              <span class="project__no mono">04</span>
+            </div>
+            <div class="project__body">
+              <p class="project__kicker">Chavimochic <span>·</span> Intranet</p>
+              <h3>CHAVIsystems</h3>
+              <p class="project__desc">
+                Intranet modular para la operación administrativa del PECH: personal, laboratorio,
+                patrimonio, transportes, papeletas, capacitaciones, comunicados y producción agraria
+                en una sola sesión.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>PHP</li><li>SQL Server</li><li>JavaScript</li><li>Bootstrap</li>
+              </ul>
+              <div class="project__foot">
+                <span class="locked">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="7" width="9" height="6.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 7V5.5a2.5 2.5 0 0 1 5 0V7" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+                  Operación interna · PECH
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="vercel producto">
+            <div class="project__media">
+              <img src="assets/proyectos/silk.webp" width="1440" height="900" alt="Landing de Silk con impresora 3D, botellas recicladas y botones de tienda" loading="lazy">
+              <span class="badge badge--live"><span></span> Live en Vercel</span>
+              <span class="project__no mono">05</span>
+            </div>
+            <div class="project__body">
+              <p class="project__kicker">Sostenibilidad <span>·</span> Landing</p>
+              <h3>Silk</h3>
+              <p class="project__desc">
+                Landing para una red colaborativa que convierte el reciclaje de botellas en
+                bonos verdes y acceso a impresión 3D, figuras, filamentos y plantillas de la comunidad.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>Next.js 16</li><li>React 19</li><li>Tailwind 4</li><li>Framer Motion</li>
+              </ul>
+              <div class="project__foot">
+                <a href="https://silk-landing-two.vercel.app" target="_blank" rel="noopener">Abrir sitio <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/LuisRz1/Silk-Landing" target="_blank" rel="noopener">Código <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="chavimochic">
+            <div class="project__media">
+              <img src="assets/proyectos/gestionti.svg" width="1200" height="750" alt="Composición de gestionTI2026: panel de ventas, indicadores y gráficos de producción agraria" loading="lazy">
+              <span class="badge">Sistema interno</span>
+              <span class="project__no mono">06</span>
+            </div>
+            <div class="project__body">
+              <p class="project__kicker">Chavimochic <span>·</span> Gestión</p>
+              <h3>gestionTI2026</h3>
+              <p class="project__desc">
+                Sistema de gestión para la Subgerencia de Desarrollo Agrícola: inventario, ventas,
+                proformas, vouchers de pago, reportes y un dashboard configurable con asistente
+                conversacional.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>PHP</li><li>SQL Server</li><li>Tabler</li><li>ApexCharts</li>
+              </ul>
+              <div class="project__foot">
+                <span class="locked">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="7" width="9" height="6.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 7V5.5a2.5 2.5 0 0 1 5 0V7" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+                  Operación interna · PECH
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="chavimochic">
+            <div class="project__media">
+              <img src="assets/proyectos/marketplace.svg" width="1200" height="750" alt="Composición de Chavimochic Marketplace: tarjetas de uva, palta y mango con un resumen de pedido" loading="lazy">
+              <span class="badge">Sistema interno</span>
+              <span class="project__no mono">07</span>
+            </div>
+            <div class="project__body">
+              <p class="project__kicker">Chavimochic <span>·</span> Comercio</p>
+              <h3>Chavimochic Marketplace</h3>
+              <p class="project__desc">
+                Tienda virtual de productos agrícolas con catálogo, carrito, pedidos y conexión
+                con los servicios de producción agraria de Chavimochic.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>PHP</li><li>SQL Server</li><li>JavaScript</li><li>APIs internas</li>
+              </ul>
+              <div class="project__foot">
+                <span class="locked">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="7" width="9" height="6.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 7V5.5a2.5 2.5 0 0 1 5 0V7" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+                  Operación interna · PECH
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="herramientas">
+            <div class="project__media">
+              <img src="assets/proyectos/separadorpdf.svg" width="1200" height="750" alt="Composición de SeparadorPDF: páginas foliadas, línea de corte y resumen de lectura OCR" loading="lazy">
+              <span class="badge">App de escritorio</span>
+              <span class="project__no mono">08</span>
+            </div>
+            <div class="project__body">
+              <p class="project__kicker">Documentos <span>·</span> Windows</p>
+              <h3>SeparadorPDF</h3>
+              <p class="project__desc">
+                Aplicación de escritorio para separar, unir y foliar PDFs, con OCR local para
+                páginas escaneadas y verificación del archivo realmente guardado. Sin subir
+                documentos a la nube.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>Python 3.12</li><li>PySide6</li><li>RapidOCR</li><li>pypdf</li>
+              </ul>
+              <div class="project__foot">
+                <span class="locked">Distribución privada · Windows 64-bit</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="hackathon">
+            <div class="project__media">
+              <img src="assets/proyectos/paypal.svg" width="1200" height="750" alt="Composición de Recover: escudo verificado, flujo de política y registro encadenado" loading="lazy">
+              <span class="badge">PayPal AI Hackathon</span>
+              <span class="project__no mono">09</span>
+            </div>
+            <div class="project__body">
+              <p class="project__kicker">Fintech <span>·</span> Agentes con control</p>
+              <h3>Recover</h3>
+              <p class="project__desc">
+                Plano de control para recuperar suscripciones impagas: compila políticas, simula
+                288 casos, exige aprobación humana sobre una operación exacta y emite un pasaporte
+                de recuperación firmado y verificable.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>Next.js</li><li>Node.js</li><li>PayPal API</li><li>Ed25519</li>
+              </ul>
+              <div class="project__foot">
+                <a href="https://github.com/LuisRz1/paypal-ai-hackathon-2026" target="_blank" rel="noopener">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="vercel producto">
+            <div class="project__media">
+              <img src="assets/proyectos/iot.svg" width="1200" height="750" alt="Composición de Smarty IoT: casa conectada, termostato y control de acceso desde el móvil" loading="lazy">
+              <span class="badge badge--live"><span></span> Live en Vercel</span>
+              <span class="project__no mono">10</span>
+            </div>
+            <div class="project__body">
+              <p class="project__kicker">IoT <span>·</span> Interfaz</p>
+              <h3>Smarty IoT</h3>
+              <p class="project__desc">
+                Interfaz de acceso para un sistema de domótica: autenticación, diseño responsive
+                y la base visual para el panel de control de dispositivos.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind</li>
+              </ul>
+              <div class="project__foot">
+                <a href="https://iot-web-proyect.vercel.app" target="_blank" rel="noopener">Abrir demo <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/LuisRz1/iot-webProyect" target="_blank" rel="noopener">Código <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="hackathon">
+            <div class="project__media">
+              <img src="assets/proyectos/orbita.svg" width="1200" height="750" alt="Composición de Órbita: planeta con anillo, trayectoria de nave y misión lunar" loading="lazy">
+              <span class="badge">NASA Space Apps</span>
+              <span class="project__no mono">11</span>
+            </div>
+            <div class="project__body">
+              <p class="project__kicker">Videojuego <span>·</span> Exploración</p>
+              <h3>Órbita: La última luz</h3>
+              <p class="project__desc">
+                Juego web de exploración espacial en pixel art 2.5D para NASA Space Apps 2026.
+                Actualmente en preparación documental: mundo, campaña de 24 misiones y mecánicas
+                de pilotaje.
+              </p>
+              <ul class="tags" aria-label="Tecnologías">
+                <li>Phaser 4</li><li>TypeScript</li><li>Vite</li><li>Zustand</li>
+              </ul>
+              <div class="project__foot">
+                <a href="https://github.com/LuisRz1/nasa-orbita" target="_blank" rel="noopener">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="projects__note reveal">
+          Las imágenes de sistemas internos son representaciones ilustrativas y no exponen datos institucionales.
+          Las capturas de productos públicos corresponden a sus sitios desplegados.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--split" id="trayectoria">
+      <div class="wrap split">
+        <div class="split__aside">
+          <p class="eyebrow reveal">02 — Trayectoria</p>
+          <h2 class="reveal">Trabajo donde el software toca el territorio.</h2>
+          <p class="split__lead reveal">
+            Mi trabajo principal está en el Proyecto Especial Chavimochic, donde los sistemas
+            cruzan catastros, campañas de campo, laboratorio y decisiones sobre el agua.
+            En paralelo construyo productos propios y participo en hackathons.
+          </p>
+          <a class="text-link reveal" href="https://github.com/LuisRz1" target="_blank" rel="noopener">
+            Ver actividad en GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="timeline__year mono">Ahora</span>
+            <div>
+              <h3>Proyecto Especial Chavimochic</h3>
+              <p>Desarrollo de sistemas de gestión, SIG y datos para agua, agricultura y administración. Del levantamiento del proceso a la puesta en producción.</p>
+              <ul class="tags"><li>PHP</li><li>PostgreSQL</li><li>SQL Server</li><li>Leaflet</li></ul>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="timeline__year mono">2026</span>
+            <div>
+              <h3>Productos independientes</h3>
+              <p>Facturación y cobranza, procesamiento local de PDFs, automatizaciones y landings desplegadas en Vercel.</p>
+              <ul class="tags"><li>Laravel</li><li>Python</li><li>Next.js</li><li>Astro</li></ul>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="timeline__year mono">2026</span>
+            <div>
+              <h3>Hackathons</h3>
+              <p>Minedu, PayPal AI y NASA Space Apps: prototipos con foco en producto y viabilidad técnica.</p>
+              <ul class="tags"><li>FastAPI</li><li>PayPal API</li><li>Phaser</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="wrap">
+        <div class="section-head section-head--tight">
+          <div>
+            <p class="eyebrow reveal">03 — Stack</p>
+            <h2 class="reveal">Herramientas que uso<br>para llevar ideas a producción.</h2>
+          </div>
+          <p class="section-head__lead reveal">
+            Elijo la tecnología por el problema, no al revés. Estos son los entornos
+            con los que trabajo con más frecuencia.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-group reveal">
+            <h3>Backend</h3>
+            <ul>
+              <li>PHP 8.3</li><li>Laravel 12</li><li>Python</li><li>FastAPI</li><li>Node.js</li>
+            </ul>
+          </div>
+          <div class="stack-group reveal">
+            <h3>Datos</h3>
+            <ul>
+              <li>PostgreSQL</li><li>PostGIS</li><li>SQL Server</li><li>MySQL</li><li>Supabase</li>
+            </ul>
+          </div>
+          <div class="stack-group reveal">
+            <h3>Frontend</h3>
+            <ul>
+              <li>JavaScript</li><li>TypeScript</li><li>React / Next.js</li><li>Astro</li><li>Flutter</li>
+            </ul>
+          </div>
+          <div class="stack-group reveal">
+            <h3>GIS, documentos e infraestructura</h3>
+            <ul>
+              <li>Leaflet</li><li>GeoServer</li><li>QGIS</li><li>OCR / PDF</li><li>Vercel · Railway · Docker</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contacto">
+      <div class="wrap">
+        <div class="contact-card reveal">
+          <div class="contact-card__glow" aria-hidden="true"></div>
+          <p class="eyebrow">04 — Contacto</p>
+          <h2>¿Tienes un problema<br>que necesita software?</h2>
+          <p>
+            Conversemos por GitHub. También puedes revisar el código de los proyectos públicos,
+            abrir un issue o escribirme para coordinar una colaboración.
+          </p>
+          <div class="contact-card__actions">
+            <a class="btn btn--primary" href="https://github.com/LuisRz1" target="_blank" rel="noopener">
+              github.com/LuisRz1
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <span class="contact-card__meta">La Libertad, Perú · UTC−5</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <p>© 2026 Luis Angulo Ruiz. Diseñado y construido con HTML, CSS y JavaScript.</p>
+      <a href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
