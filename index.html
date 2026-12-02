@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Luis Gustavo Angulo Ruiz — Cuaderno de proyectos</title>
-  <meta name="description" content="Portafolio de Luis Gustavo Angulo Ruiz, Ingeniero de Sistemas: Geoportal SGDA, CHAVIsystems, plataformas web, SIG y productos desplegados en Vercel.">
+  <meta name="description" content="Portafolio de Luis Gustavo Angulo Ruiz, Ingeniero de Sistemas: Geoportal SGDA, CHAVIsystems, agentes de IA, plataformas web, SIG y productos desplegados en Vercel.">
   <meta name="author" content="Luis Gustavo Angulo Ruiz">
   <meta name="theme-color" content="#d8d0c0">
   <link rel="canonical" href="https://luisrz1.github.io/portafolio/">
@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="Luis Gustavo Angulo Ruiz">
   <meta property="og:url" content="https://luisrz1.github.io/portafolio/">
   <meta property="og:title" content="Luis Gustavo Angulo Ruiz — Cuaderno de proyectos">
-  <meta property="og:description" content="Ingeniero de Sistemas. SIG, gestión pública, datos y productos web. Un cuaderno con los sistemas que he construido.">
+  <meta property="og:description" content="Ingeniero de Sistemas. SIG, gestión pública, datos, agentes de IA y productos web. Un cuaderno con los sistemas que he construido.">
   <meta property="og:image" content="https://luisrz1.github.io/portafolio/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -68,11 +68,22 @@
               <p class="kicker reveal">Cuaderno de proyectos <span>·</span> 2026 <span>·</span> La Libertad, Perú</p>
               <h1 class="reveal">Luis Gustavo<br><span class="marker">Angulo Ruiz</span></h1>
               <p class="role reveal">Ingeniero de Sistemas · Full stack</p>
+              <div class="mobile-portrait reveal">
+                <figure>
+                  <img src="assets/perfil.jpg" width="640" height="640" alt="Luis Gustavo Angulo Ruiz" loading="lazy">
+                  <figcaption>Luis · 2026</figcaption>
+                </figure>
+                <p>hola,<br>este soy yo.</p>
+              </div>
               <p class="summary reveal">
                 Cerca de 2 años construyendo software de gestión, aplicaciones móviles y bases de datos
                 relacionales. En el Proyecto Especial Chavimochic desarrollo plataformas para agua,
                 agricultura y laboratorio; antes trabajé en QA Automation. Me gustan los sistemas
                 ordenados, las consultas rápidas y el código que el equipo puede mantener.
+              </p>
+              <p class="ai-line reveal">
+                También construyo <strong>agentes de IA</strong>: asistentes RAG, Text-to-SQL y
+                automatizaciones que consultan datos y ejecutan tareas con límites claros.
               </p>
 
               <ul class="contacts reveal" aria-label="Datos de contacto">
@@ -191,7 +202,7 @@
                 <ul class="bullets">
                   <li>Catastro unificado con Leaflet, GeoServer y PostGIS.</li>
                   <li>Campañas, laboratorio y órdenes por valle.</li>
-                  <li>Reportes y asistente Text-to-SQL de solo lectura.</li>
+                  <li>Reportes y agente Text-to-SQL de solo lectura.</li>
                 </ul>
               </div>
 
@@ -274,34 +285,81 @@
               </div>
             </article>
 
-            <div class="project-grid">
-              <article class="project project--card reveal" data-tags="vercel hackathon">
-                <header class="project__head">
-                  <span class="project__num">03</span>
-                  <div>
-                    <p class="project__meta">Hackathon Minedu <span>·</span> edtech</p>
-                    <h3>BattleGraph</h3>
-                  </div>
-                  <span class="stamp stamp--live">live</span>
-                </header>
-                <figure class="shot shot--card">
+            <article class="project project--wide reveal" data-tags="vercel hackathon">
+              <header class="project__head">
+                <span class="project__num">03</span>
+                <div>
+                  <p class="project__meta">Hackathon Minedu <span>·</span> edtech</p>
+                  <h3>BattleGraph</h3>
+                </div>
+                <span class="stamp stamp--live">demo live</span>
+              </header>
+
+              <div class="shots shots--four">
+                <figure class="shot">
                   <span class="tape" aria-hidden="true"></span>
-                  <a href="https://battlegraf-landing-five.vercel.app" target="_blank" rel="noopener">
-                    <img src="assets/proyectos/battlegraf.webp" width="1440" height="900" alt="Landing de BattleGraph con estética de videojuego" loading="lazy">
+                  <a href="assets/proyectos/battlegraf-hero.webp" target="_blank" rel="noopener">
+                    <img src="assets/proyectos/battlegraf-hero.webp" width="1200" height="750" alt="Landing de BattleGraph con el mensaje Conquista el grafo" loading="lazy">
                   </a>
-                  <figcaption>Landing en Vercel</figcaption>
+                  <figcaption>Landing institucional <small>captura real</small></figcaption>
                 </figure>
-                <p class="project__desc">
-                  Plataforma escolar de aprendizaje gamificado: los estudiantes conquistan un grafo
-                  de materias con trivia, tareas, XP, rangos y clanes. Landing, panel web y MVP móvil.
-                </p>
-                <ul class="tags"><li>Astro</li><li>Flutter</li><li>FastAPI</li><li>Supabase</li></ul>
+                <figure class="shot shot--tilt">
+                  <span class="tape" aria-hidden="true"></span>
+                  <a href="assets/proyectos/battlegraf-mapa.webp" target="_blank" rel="noopener">
+                    <img src="assets/proyectos/battlegraf-mapa.webp" width="1200" height="750" alt="BattleGraph: mapa de territorios conectados como un grafo" loading="lazy">
+                  </a>
+                  <figcaption>Mapa de territorios</figcaption>
+                </figure>
+                <figure class="shot shot--tilt2">
+                  <span class="tape" aria-hidden="true"></span>
+                  <a href="assets/proyectos/battlegraf-versus.webp" target="_blank" rel="noopener">
+                    <img src="assets/proyectos/battlegraf-versus.webp" width="1200" height="750" alt="BattleGraph: batalla de trivia entre atacante y defensor" loading="lazy">
+                  </a>
+                  <figcaption>Batalla de trivia</figcaption>
+                </figure>
+                <figure class="shot">
+                  <span class="tape" aria-hidden="true"></span>
+                  <a href="assets/proyectos/battlegraf-como-jugar.webp" target="_blank" rel="noopener">
+                    <img src="assets/proyectos/battlegraf-como-jugar.webp" width="1200" height="750" alt="BattleGraph: pasos para conquistar un nodo" loading="lazy">
+                  </a>
+                  <figcaption>Cómo se juega</figcaption>
+                </figure>
+              </div>
+
+              <div class="project__cols">
+                <div>
+                  <p class="project__desc">
+                    BattleGraph convierte el contenido de clase en un mapa de territorios. Cada nodo
+                    representa un tema y se conquista respondiendo preguntas: los aciertos pintan el
+                    mapa, otorgan XP y desbloquean mejoras para atacar la base rival.
+                  </p>
+                  <p class="project__desc">
+                    El producto incluye landing institucional, panel para docentes y directores, y una
+                    app móvil en Flutter. La API comparte cuentas y progreso con Supabase; las batallas
+                    son por turnos y respetan las conexiones del grafo.
+                  </p>
+                  <p class="scribble">Un quiz da un puntaje; BattleGraph cambia el mapa.</p>
+                </div>
+                <ul class="bullets">
+                  <li>Grafo de materias, nodos, conexiones y conquista por turnos.</li>
+                  <li>Batallas 1v1, 2v2 y 5v5 con XP, rangos, clanes y tareas.</li>
+                  <li>Panel institucional en Astro + app Flutter + API FastAPI/Supabase.</li>
+                  <li>MVP técnico en evolución: autenticación, banco de preguntas, batalla 1v1 y progresión funcionando.</li>
+                </ul>
+              </div>
+
+              <div class="project__bottom">
+                <ul class="tags" aria-label="Tecnologías">
+                  <li>Astro</li><li>Flutter</li><li>FastAPI</li><li>Supabase</li><li>PostgreSQL</li>
+                </ul>
                 <div class="project__links">
                   <a href="https://battlegraf-landing-five.vercel.app" target="_blank" rel="noopener">abrir demo ↗</a>
                   <a href="https://github.com/LuisRz1/battlegraf" target="_blank" rel="noopener">código ↗</a>
                 </div>
-              </article>
+              </div>
+            </article>
 
+            <div class="project-grid">
               <article class="project project--card reveal" data-tags="producto">
                 <header class="project__head">
                   <span class="project__num">04</span>
@@ -341,6 +399,16 @@
                   </a>
                   <figcaption>Reciclaje + impresión 3D</figcaption>
                 </figure>
+                <div class="filmstrip">
+                  <figure class="shot shot--thumb">
+                    <img src="assets/proyectos/silk-bonos.webp" width="1200" height="750" alt="Silk: sistema de bonos verdes por reciclar botellas" loading="lazy">
+                    <figcaption class="sr-only">Bonos verdes</figcaption>
+                  </figure>
+                  <figure class="shot shot--thumb">
+                    <img src="assets/proyectos/silk-tienda.webp" width="1200" height="750" alt="Silk: tienda de figuras y filamentos de impresión 3D" loading="lazy">
+                    <figcaption class="sr-only">Tienda 3D</figcaption>
+                  </figure>
+                </div>
                 <p class="project__desc">
                   Landing para una red colaborativa que convierte el reciclaje de botellas en bonos
                   verdes y acceso a impresión 3D, figuras, filamentos y plantillas.
@@ -487,6 +555,12 @@
                   </a>
                   <figcaption>Demo jugable en Vercel</figcaption>
                 </figure>
+                <div class="filmstrip filmstrip--single">
+                  <figure class="shot shot--thumb">
+                    <img src="assets/proyectos/orbita-juego.webp" width="1200" height="750" alt="Órbita: gameplay en tercera persona frente a la base lunar" loading="lazy">
+                    <figcaption class="sr-only">Gameplay: primera luz</figcaption>
+                  </figure>
+                </div>
                 <p class="project__desc">
                   Juego web de exploración espacial en pixel art 2.5D para NASA Space Apps 2026.
                   Campaña de 24 misiones, pilotaje y una criatura llamada LUMA.
@@ -497,12 +571,6 @@
                   <a href="https://github.com/LuisRz1/nasa-orbita" target="_blank" rel="noopener">código ↗</a>
                 </div>
               </article>
-
-              <aside class="margin-note reveal" aria-label="Más proyectos en GitHub">
-                <span class="margin-note__arrow" aria-hidden="true">↘</span>
-                <p>hay más experimentos, borradores y código suelto en</p>
-                <a href="https://github.com/LuisRz1" target="_blank" rel="noopener">github.com/LuisRz1</a>
-              </aside>
             </div>
           </div>
 
@@ -535,6 +603,11 @@
                 Hoy trabajo en el Proyecto Especial Chavimochic, donde he participado en el
                 diseño y desarrollo de sistemas para laboratorio, catastro, agua y agricultura.
                 También construyo productos propios y prototipos para hackathons.
+              </p>
+              <p>
+                Últimamente trabajo con <strong>agentes de IA</strong>: asistentes RAG, Text-to-SQL,
+                automatizaciones con LLM y flujos que combinan herramientas. Me interesa que el
+                agente tenga límites claros, validación y una salida que se pueda auditar.
               </p>
               <p class="scribble">Tecnología útil, no tecnología de vitrina.</p>
             </div>
@@ -597,6 +670,10 @@
               <h3>GIS, documentos e infra</h3>
               <ul><li>Leaflet</li><li>GeoServer</li><li>QGIS</li><li>OCR / PDF</li><li>Vercel · Railway · Docker</li></ul>
             </div>
+            <div class="stack-card stack-card--wide reveal">
+              <h3>IA y agentes</h3>
+              <ul><li>LLM APIs</li><li>RAG</li><li>Text-to-SQL</li><li>Tool calling</li><li>OpenAI-compatible</li><li>n8n</li></ul>
+            </div>
           </div>
         </section>
 
@@ -638,6 +715,25 @@
         <p>© 2026 Luis Gustavo Angulo Ruiz · hecho con lápiz, papel y código.</p>
         <a href="#inicio">volver arriba ↑</a>
       </footer>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__backdrop" type="button" data-lightbox-close aria-label="Cerrar galería"></button>
+    <div class="lightbox__dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" tabindex="-1">
+      <p class="sr-only" id="lightbox-title">Galería de imágenes del proyecto</p>
+      <button class="lightbox__close" type="button" data-lightbox-close aria-label="Cerrar galería">×</button>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" data-lightbox-prev aria-label="Imagen anterior">←</button>
+      <figure class="lightbox__figure">
+        <img id="lightbox-image" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button class="lightbox__nav lightbox__nav--next" type="button" data-lightbox-next aria-label="Imagen siguiente">→</button>
+      <div class="lightbox__bar">
+        <span class="lightbox__counter" id="lightbox-counter">1 / 1</span>
+        <span class="lightbox__project" id="lightbox-project"></span>
+      </div>
+      <div class="lightbox__thumbs" id="lightbox-thumbs"></div>
     </div>
   </div>
 </body>
